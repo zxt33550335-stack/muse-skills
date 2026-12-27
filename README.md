@@ -1,2 +1,36 @@
 # muse-skills
-存放和分享Muse skill的仓库
+
+存放和分享 Muse skill 的仓库，由 Chow 和小缪一起维护。
+
+A collection of skills for Muse, maintained by Chow and 小缪.
+
+## 目录结构
+
+每个 skill 一个文件夹，放在 `skills/` 下：
+
+```text
+skills/
+  <skill-name>/
+    SKILL.md      # skill 说明与使用方法
+    ...           # 脚本、参考资料等
+```
+
+## Skill 列表
+
+暂无原创 skill，敬请期待。
+
+## 正在使用的第三方 Skill
+
+以下 skill 不是本仓库作者的作品，列在这里仅作记录和致谢，代码请到原仓库获取：
+
+- [muse-wechat-ilink-skill](https://github.com/samirlindskog538-web/muse-wechat-ilink-skill) — 把 Muse 接入微信（iLink 桥）
+
+## 安装方法
+
+把某个 skill 文件夹复制到 Muse 的自定义 skill 目录（`~/workspace/custom-skills/`），
+然后让 Muse 读取其中的 `SKILL.md` 并按说明完成安装即可。
+安装前请先审查 skill 的内容，确认它只做它声称的事情。
+
+## 许可证
+
+除非单个 skill 文件夹内另有说明，本仓库内容采用 MIT 许可证。
