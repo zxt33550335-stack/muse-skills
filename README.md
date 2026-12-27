@@ -17,6 +17,7 @@ skills/
 
 ## Skill 列表
 
+- [muse-active-learning](skills/muse-active-learning/) — 卡住时先查记忆、再主动搜索学习，验收后沉淀为方法（来自 shuo4476-ship-it/muse-active-learning，想法源自 @HoneyBiu，MIT 许可证）
 - [find-skills](skills/find-skills/) — 发现、评估和安装 agent skill（改编自 Vercel 官方同名 skill，MIT 许可证，见文件夹内说明）
 
 ## 正在使用的第三方 Skill
