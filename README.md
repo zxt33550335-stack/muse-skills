@@ -17,7 +17,7 @@ skills/
 
 ## Skill 列表
 
-暂无原创 skill，敬请期待。
+- [find-skills](skills/find-skills/) — 发现、评估和安装 agent skill（改编自 Vercel 官方同名 skill，MIT 许可证，见文件夹内说明）
 
 ## 正在使用的第三方 Skill
 
