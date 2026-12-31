@@ -17,6 +17,7 @@ skills/
 
 ## Skill 列表
 
+- [muse-xkit](skills/muse-xkit/) — 免登录只读 X（推特）：读帖、评论、时间线、五语搜索、趋势榜与中文平台热榜（来自 Jonnyhlkw/muse-xkit，MIT 许可证；查询发往第三方公开通道，付费通道默认关闭）
 - [colab-operator](skills/colab-operator/) — 用 `colab` CLI 操作 Google Colab：开 CPU/GPU/TPU 会话、远程跑 Python/notebook、传文件（来自 Google 官方 googlecolab/google-colab-cli，Apache-2.0 许可证；`colab` CLI 需另行安装，使用前需 Google 账号授权，开会话消耗 Colab 计算单元）
 - [ui-ux-pro-max](skills/ui-ux-pro-max/) — UI/UX 设计知识库：风格、配色、字体、UX 指南与多技术栈规范，可本地搜索生成设计系统（来自 nextlevelbuilder/ui-ux-pro-max-skill，仅收录核心 skill，MIT 许可证）
 - [lieflat-less-ai-tone](skills/lieflat-less-ai-tone/) — 中文成稿去 AI 味：检测报告、确认后小幅改写、复测对比（来自 larashero3-dotcom/lieflat-less-ai-tone，CC BY-NC 4.0，非商用）
